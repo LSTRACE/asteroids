@@ -1,10 +1,10 @@
-import pygame
+import pygame # pyright: ignore[reportMissingImports]
 from constants import PLAYER_RADIUS, PLAYER_SPEED, PLAYER_TURN_SPEED, LINE_WIDTH
 from circleshape import CircleShape
 
 # Player Class
 class Player(CircleShape):
-    def __init__(self, x, y) -> None:
+    def __init__(self, x: float, y: float) -> None:
         super().__init__(x, y, PLAYER_RADIUS)
         self.rotation = 0
 
